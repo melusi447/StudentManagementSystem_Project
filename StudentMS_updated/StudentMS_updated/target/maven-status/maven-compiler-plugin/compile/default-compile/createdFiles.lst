@@ -1,0 +1,12 @@
+com\studentms\db\DatabaseConnection.class
+com\studentms\dao\CourseDAO.class
+com\studentms\dao\EnrolmentDAO.class
+com\studentms\service\StudentService.class
+com\studentms\ui\ConsoleUI.class
+com\studentms\Main.class
+com\studentms\model\Enrolment.class
+com\studentms\model\Student.class
+com\studentms\model\Course.class
+com\studentms\service\EnrolmentService.class
+com\studentms\service\CourseService.class
+com\studentms\dao\StudentDAO.class
